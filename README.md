@@ -1,26 +1,20 @@
 # 黄金交易终端 · 概念预览
 
 > [!NOTE]
-> **仅供公开技术参考。合成演示中的图表、记录和案例均为虚构数据。运行截图中的敏感区域已遮盖。**
+> **仅供公开技术参考。图表、委托和事件均为虚构数据。账户、策略和内部信息已遮盖。**
 >
-> **For public technical reference. Sensitive regions in runtime captures are masked, and the separate walkthrough uses synthetic data.**
+> **Concept preview for public technical reference. Charts, orders, and events use synthetic data.**
 
-## 项目构想
+## 工作区预览
 
-以实际黄金交易终端的品种工作区为参考，把日内行情、事件快讯、模拟委托和品种账本放在一起。委托与成交回报的接口设计参考 OpenCTP。
+![黄金交易终端工作区合成数据预览](preview.png)
 
-## 运行界面截图
+沿用实机操作台的布局，左侧显示黄金行情和报价，右侧显示 OpenCTP 模拟委托与快讯。图中的 K 线、订单价格、手数和回报时间均为虚构。
 
-取自运行中的黄金交易操作台。画面保留行情区与 OpenCTP 模拟委托区的位置，合约明细、价格走势、指标、账户与委托数据已遮盖。
+下载仓库后，用浏览器打开 [工作区预览](index.html)。可以切换「日内行情 / 局部放大」，再查看同一笔样例委托的受理、部分成交与全部成交回报。
 
-![黄金交易终端运行界面脱敏截图](running-preview.png)
+## 实机布局参考
 
-## 合成数据演示
-
-![黄金交易终端工作区概念预览](preview.png)
-
-上方是虚构黄金合约的 K 线和快讯，下方是一笔合成委托及其成交回报。合约、价格、数量和时间都是演示数据。
-
-下载后可在浏览器打开 [静态工作区](index.html)。
+实机截图取自正在运行的黄金交易操作台。 [查看脱敏后的布局截图](running-preview.png)
 
 接口参考 [OpenCTP 官方仓库](https://github.com/openctp/openctp)。
